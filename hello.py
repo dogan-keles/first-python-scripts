@@ -260,3 +260,7 @@ import json
 data = '{"name": "Doğan", "age": 30}'
 json_string = json.dumps(data)
 
+if x>10:
+    print("Big number")
+
+result = 10/0
