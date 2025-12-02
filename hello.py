@@ -242,3 +242,21 @@ def simple_function():
 f, l, = simple_function()
 
 print(l)
+
+import math
+math.sqrt(16)
+print(math.sqrt(16))
+
+import datetime
+today = datetime.date.today()
+print(today)
+
+
+import os
+current_dir = os.getcwd()
+print(current_dir)
+
+import json
+data = '{"name": "Doğan", "age": 30}'
+json_string = json.dumps(data)
+
